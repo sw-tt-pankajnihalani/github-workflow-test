@@ -1,0 +1,13 @@
+name : Pankaj
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Demo workflow
+        run: echo "Hello Message"
